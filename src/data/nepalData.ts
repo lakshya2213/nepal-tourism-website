@@ -1,3 +1,10 @@
+import heroNepalImage from '../assets/images/hero_nepal_himalayas_1797321772833.jpg';
+import kanyamTeaImage from '../assets/images/kanyam_ilam_tea_1797321773860.jpg';
+import janakpurMandirImage from '../assets/images/janakpur_janaki_mandir_1797321774922.jpg';
+import kathmanduHeritageImage from '../assets/images/kathmandu_valley_heritage_1797321775626.jpg';
+import pokharaLakeImage from '../assets/images/pokhara_phewa_lake_1797321775656.jpg';
+import raraLakeImage from '../assets/images/rara_lake_karnali_1797321775696.jpg';
+
 export type Language = 'en' | 'ne';
 
 export interface LocalizedText {
@@ -60,7 +67,7 @@ export interface MonthGuide {
   suitabilityLevel: 'ideal' | 'good' | 'moderate' | 'caution';
 }
 
-export const HERO_IMAGE = '/src/assets/images/hero_nepal_himalayas_1797321772833.jpg';
+export const HERO_IMAGE = heroNepalImage;
 
 export const UI_COPY = {
   brand: 'NEPAL UNFOLDED',
@@ -212,7 +219,7 @@ export const DESTINATIONS: Destination[] = [
       ne: 'स्थानीय चिया बगान अवलोकन, चिया प्रशोधन केन्द्र भ्रमण र लिम्बू, राई तथा पहाडी समुदायको आतिथ्य अनुभव।',
     },
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Kanyam+Tea+Garden+Ilam+Nepal',
-    imageUrl: '/src/assets/images/kanyam_ilam_tea_1797321773860.jpg',
+    imageUrl: kanyamTeaImage,
     imageAlt: {
       en: 'Rolling green tea garden terraces in Kanyam, Ilam, Nepal under morning mist',
       ne: 'बिहानको कुहिरोबीच कन्याम, इलामका हरियाली चियाबारीका पाखाहरू',
@@ -252,7 +259,7 @@ export const DESTINATIONS: Destination[] = [
       ne: 'मिथिला चित्रकला अवलोकन, गङ्गासागर पोखरीको साँझको आरती र विवाह पञ्चमीको सांस्कृतिक महत्त्वबारे जानकारी।',
     },
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Janaki+Mandir+Janakpur+Nepal',
-    imageUrl: '/src/assets/images/janakpur_janaki_mandir_1797321774922.jpg',
+    imageUrl: janakpurMandirImage,
     imageAlt: {
       en: 'White ornate facade and courtyard of Janaki Mandir in Janakpur, Nepal',
       ne: 'जनकपुरस्थित जानकी मन्दिरको कलात्मक प्राङ्गण र वास्तुकला',
@@ -294,7 +301,7 @@ export const DESTINATIONS: Destination[] = [
       ne: 'दरबार क्षेत्रको भ्रमण, भक्तपुरको माटोका भाँडा र काष्ठकला अवलोकन तथा स्वयम्भूनाथ र बौद्धनाथ स्तूप परिक्रमा।',
     },
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bhaktapur+Durbar+Square+Kathmandu+Valley+Nepal',
-    imageUrl: '/src/assets/images/kathmandu_valley_heritage_1797321775626.jpg',
+    imageUrl: kathmanduHeritageImage,
     imageAlt: {
       en: 'Historic pagoda temples and carved brick square in Kathmandu Valley, Nepal',
       ne: 'काठमाडौँ उपत्यकाको ऐतिहासिक प्यागोडा मन्दिर र दरबार क्षेत्र',
@@ -334,7 +341,7 @@ export const DESTINATIONS: Destination[] = [
       ne: 'फेवातालमा डुङ्गा सयर गर्दै तालबाराही मन्दिर दर्शन, सराङकोटबाट सूर्योदय र अन्तर्राष्ट्रिय पर्वतीय सङ्ग्रहालय भ्रमण।',
     },
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Phewa+Lake+Pokhara+Nepal',
-    imageUrl: '/src/assets/images/pokhara_phewa_lake_1797321775656.jpg',
+    imageUrl: pokharaLakeImage,
     imageAlt: {
       en: 'Wooden boats on Phewa Lake reflecting Machapuchare mountain in Pokhara, Nepal',
       ne: 'माछापुच्छ्रे हिमालको प्रतिबिम्बसहित पोखराको फेवाताल र डुङ्गाहरू',
@@ -416,7 +423,7 @@ export const DESTINATIONS: Destination[] = [
       ne: 'तालको शान्त परिक्रमा, मुर्मा टपबाट दृश्य अवलोकन र कर्णालीको मौलिक ग्रामीण जनजीवन अनुभव।',
     },
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Rara+Lake+Mugu+Nepal',
-    imageUrl: '/src/assets/images/rara_lake_karnali_1797321775696.jpg',
+    imageUrl: raraLakeImage,
     imageAlt: {
       en: 'Deep blue waters of Rara Lake surrounded by pine forests and snowy peaks in Karnali, Nepal',
       ne: 'सल्लाका जङ्गल र हिमाली चुचुराले घेरिएको कर्णालीको रारा ताल',
