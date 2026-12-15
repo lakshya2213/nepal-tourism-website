@@ -5,7 +5,56 @@ import kathmanduHeritageImage from '../assets/images/kathmandu_valley_heritage_1
 import pokharaLakeImage from '../assets/images/pokhara_phewa_lake_1797321775656.jpg';
 import raraLakeImage from '../assets/images/rara_lake_karnali_1797321775696.jpg';
 
+import koshiEverestPhoto from '../assets/images/provinces/koshi_everest.jpg';
+import madheshJanakpurPhoto from '../assets/images/provinces/madhesh_janakpur_day1.jpg';
+import bagmatiSwayambhunathPhoto from '../assets/images/provinces/bagmati_swayambhunath_2018.jpg';
+import gandakiPokharaPhoto from '../assets/images/provinces/gandaki_pokhara.jpg';
+import lumbiniMayaDeviPhoto from '../assets/images/provinces/lumbini_mayadevi.jpg';
+import karnaliRaraPhoto from '../assets/images/provinces/karnali_rara.jpg';
+import sudurpashchimKhaptadPhoto from '../assets/images/provinces/sudurpashchim_khaptad.jpg';
+
 export type Language = 'en' | 'ne';
+
+export const PROVINCE_IMAGES: Record<string, string> = {
+  koshi: koshiEverestPhoto,
+  madhesh: madheshJanakpurPhoto,
+  bagmati: bagmatiSwayambhunathPhoto,
+  gandaki: gandakiPokharaPhoto,
+  lumbini: lumbiniMayaDeviPhoto,
+  karnali: karnaliRaraPhoto,
+  sudurpashchim: sudurpashchimKhaptadPhoto,
+};
+
+export const PROVINCE_IMAGE_ALTS: Record<string, LocalizedText> = {
+  koshi: {
+    en: 'Mount Everest (Sagarmatha) in the Himalayas, Koshi Province, Nepal',
+    ne: 'कोशी प्रदेश, नेपालको हिमाली क्षेत्रमा रहेको सगरमाथा हिमाल',
+  },
+  madhesh: {
+    en: 'Janaki Mandir in Janakpur, Madhesh Province, Nepal',
+    ne: 'मधेश प्रदेश, जनकपुरस्थित जानकी मन्दिर',
+  },
+  bagmati: {
+    en: 'Swayambhunath Stupa in Kathmandu, Bagmati Province, Nepal',
+    ne: 'बागमती प्रदेश, काठमाडौँस्थित स्वयम्भूनाथ स्तूप',
+  },
+  gandaki: {
+    en: 'Phewa Lake and Machhapuchhre in Pokhara, Gandaki Province, Nepal',
+    ne: 'गण्डकी प्रदेश, पोखराको फेवाताल र माछापुच्छ्रे हिमाल',
+  },
+  lumbini: {
+    en: 'Maya Devi Temple in Lumbini, Lumbini Province, Nepal',
+    ne: 'लुम्बिनी प्रदेश, लुम्बिनीस्थित मायादेवी मन्दिर',
+  },
+  karnali: {
+    en: 'Rara Lake in Karnali Province, Nepal',
+    ne: 'कर्णाली प्रदेश, नेपालको रारा ताल',
+  },
+  sudurpashchim: {
+    en: 'Khaptad National Park in Sudurpashchim Province, Nepal',
+    ne: 'सुदूरपश्चिम प्रदेश, नेपालको खप्तड राष्ट्रिय निकुञ्ज',
+  },
+};
 
 export interface LocalizedText {
   en: string;

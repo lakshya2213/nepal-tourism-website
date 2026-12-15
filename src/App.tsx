@@ -6,6 +6,8 @@ import {
   UI_COPY,
   DESTINATIONS,
   PROVINCES,
+  PROVINCE_IMAGES,
+  PROVINCE_IMAGE_ALTS,
   FOODS,
   MONTHS_GUIDE,
   type Destination,
@@ -396,6 +398,8 @@ export default function App() {
                         destination={highlight}
                         language={language}
                         aspectClass="aspect-[4/3]"
+                        imageOverrideUrl={PROVINCE_IMAGES[province.id]}
+                        imageOverrideAlt={PROVINCE_IMAGE_ALTS[province.id]?.[language]}
                       />
                     </button>
 

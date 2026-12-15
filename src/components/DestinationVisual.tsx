@@ -7,6 +7,8 @@ interface DestinationVisualProps {
   language: Language;
   aspectClass?: string;
   className?: string;
+  imageOverrideUrl?: string;
+  imageOverrideAlt?: string;
 }
 
 function LumbiniArchivalPlate({ language }: { language: Language }) {
@@ -174,8 +176,25 @@ export function DestinationVisual({
   language,
   aspectClass = 'aspect-[4/3]',
   className = '',
+  imageOverrideUrl,
+  imageOverrideAlt,
 }: DestinationVisualProps) {
   const [imgError, setImgError] = useState(false);
+
+  if (imageOverrideUrl && !imgError) {
+    return (
+      <div className={`relative overflow-hidden bg-[#E6DDD0] ${aspectClass} ${className}`}>
+        <img
+          src={imageOverrideUrl}
+          alt={imageOverrideAlt ?? destination.imageAlt[language]}
+          referrerPolicy="no-referrer"
+          loading="lazy"
+          onError={() => setImgError(true)}
+          className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+        />
+      </div>
+    );
+  }
 
   if (destination.plateType === 'lumbini') {
     return (
