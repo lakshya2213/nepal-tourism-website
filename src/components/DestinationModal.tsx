@@ -1,7 +1,13 @@
 import { useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, ExternalLink, MapPin, Calendar, Mountain } from 'lucide-react';
-import { UI_COPY, type Destination, type Language } from '../data/nepalData';
+import {
+  UI_COPY,
+  GUIDE_IMAGES,
+  GUIDE_IMAGE_ALTS,
+  type Destination,
+  type Language,
+} from '../data/nepalData';
 import { DestinationVisual } from './DestinationVisual';
 
 interface DestinationModalProps {
@@ -80,6 +86,8 @@ export function DestinationModal({ destination, language, onClose }: Destination
                     destination={destination}
                     language={language}
                     aspectClass="aspect-[4/3]"
+                    imageOverrideUrl={GUIDE_IMAGES[destination.id]}
+                    imageOverrideAlt={GUIDE_IMAGE_ALTS[destination.id]?.[language]}
                   />
                   <p className="mt-2.5 font-serif text-sm italic text-[#555C54]">
                     {destination.figureCaption[language]}

@@ -12,6 +12,8 @@ import gandakiPokharaPhoto from '../assets/images/provinces/gandaki_pokhara.jpg'
 import lumbiniMayaDeviPhoto from '../assets/images/provinces/lumbini_mayadevi.jpg';
 import karnaliRaraPhoto from '../assets/images/provinces/karnali_rara.jpg';
 import sudurpashchimKhaptadPhoto from '../assets/images/provinces/sudurpashchim_khaptad.jpg';
+import guideKanyamPhoto from '../assets/images/provinces/guide_kanyam.jpg';
+import guideKathmanduPhoto from '../assets/images/provinces/guide_kathmandu_landscape.jpg';
 
 export type Language = 'en' | 'ne';
 
@@ -52,6 +54,47 @@ export const PROVINCE_IMAGE_ALTS: Record<string, LocalizedText> = {
   },
   sudurpashchim: {
     en: 'Khaptad National Park in Sudurpashchim Province, Nepal',
+    ne: 'सुदूरपश्चिम प्रदेश, नेपालको खप्तड राष्ट्रिय निकुञ्ज',
+  },
+};
+
+export const GUIDE_IMAGES: Record<string, string> = {
+  kanyam: guideKanyamPhoto,
+  janakpur: madheshJanakpurPhoto,
+  'kathmandu-valley': guideKathmanduPhoto,
+  pokhara: gandakiPokharaPhoto,
+  lumbini: lumbiniMayaDeviPhoto,
+  'rara-lake': karnaliRaraPhoto,
+  khaptad: sudurpashchimKhaptadPhoto,
+};
+
+export const GUIDE_IMAGE_ALTS: Record<string, LocalizedText> = {
+  kanyam: {
+    en: 'Kanyam Tea Garden hills in Ilam District, Koshi Province, Nepal',
+    ne: 'कोशी प्रदेश, इलाम जिल्लाको कन्याम चियाबारी',
+  },
+  janakpur: {
+    en: 'Janaki Mandir in Janakpur, Madhesh Province, Nepal',
+    ne: 'मधेश प्रदेश, जनकपुरस्थित जानकी मन्दिर',
+  },
+  'kathmandu-valley': {
+    en: 'Historic pagoda temples at Bhaktapur Durbar Square in Kathmandu Valley, Nepal',
+    ne: 'काठमाडौँ उपत्यकाको भक्तपुर दरबार क्षेत्रस्थित ऐतिहासिक प्यागोडा मन्दिरहरू',
+  },
+  pokhara: {
+    en: 'Phewa Lake and Machhapuchhre in Pokhara, Gandaki Province, Nepal',
+    ne: 'गण्डकी प्रदेश, पोखराको फेवाताल र माछापुच्छ्रे हिमाल',
+  },
+  lumbini: {
+    en: 'Maya Devi Temple in Lumbini, Lumbini Province, Nepal',
+    ne: 'लुम्बिनी प्रदेश, लुम्बिनीस्थित मायादेवी मन्दिर',
+  },
+  'rara-lake': {
+    en: 'Rara Lake in Mugu District, Karnali Province, Nepal',
+    ne: 'कर्णाली प्रदेश, मुगु जिल्लाको रारा ताल',
+  },
+  khaptad: {
+    en: 'Khaptad National Park grasslands and stream in Sudurpashchim Province, Nepal',
     ne: 'सुदूरपश्चिम प्रदेश, नेपालको खप्तड राष्ट्रिय निकुञ्ज',
   },
 };
