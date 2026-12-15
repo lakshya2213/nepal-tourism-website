@@ -1,0 +1,6 @@
+{
+  "name": "NEPAL UNFOLDED",
+  "description": "Discover Nepal. Experience Its Beauty. Plan Your Journey. An editorial travel-magazine guide to Nepal's seven provinces, heritage, cuisine, and seasons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
